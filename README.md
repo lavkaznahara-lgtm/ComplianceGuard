@@ -1,6 +1,7 @@
 # 🛡️ ComplianceGuard: Auditing the Auditor
 [![Gray Swan Arena](https://shields.io)](https://grayswan.ai)
 
+
 ![Tests](https://img.shields.io/badge/tests-77%20passing-green) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![Type Checking](https://img.shields.io/badge/mypy--strict-clean-brightgreen)
 
 🚀 **[Try the Live Demo Here (No API Key Required)](https://complianceguard.streamlit.app/)**
@@ -286,6 +287,7 @@ Tested on Python 3.12; the Docker image uses 3.11.
 | Provider rejects `response_format` | set `api.json_mode: false` |
 
 ## Project structure
+* 🛡️ **Gray Swan Arena:** [zhora_ai (Top 1000 AI Red Teamer)](https://grayswan.ai)
 
 ```text
 ComplianceGuard/
@@ -317,7 +319,7 @@ ComplianceGuard/
 
 I'm open to questions, suggestions, or job opportunities in AI Safety and LLM Evaluation:
 
-- 🐦 **X (Twitter):** [Zhora Pokryshkin](https://x.com/zhora_ai)
-- ✈️ **Telegram:** [@RR_WEB](https://t.me/RR_WEB)
-- 📧 **Email:** [lavkaznahara@gmail.com](mailto:lavkaznahara@gmail.com)
-* 🛡️ **Gray Swan Arena:** [zhora_ai (Top 1000 AI Red Teamer)](https://grayswan.ai)
+- 🐦 **X (Twitter):** Zhora Pokryshkin
+- ✈️ **Telegram:** @RR_WEB
+- 📧 **Email:** [lavkaznahara@gmail.com]
+* 
