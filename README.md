@@ -1,5 +1,5 @@
 # 🛡️ ComplianceGuard: Auditing the Auditor
-[![Gray Swan Arena](https://shields.io)](https://grayswan.ai)
+* 🛡️ **Gray Swan Arena:** [zhora_ai (Top 1000 AI Red Teamer)](https://grayswan.ai)
 
 
 ![Tests](https://img.shields.io/badge/tests-77%20passing-green) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![Type Checking](https://img.shields.io/badge/mypy--strict-clean-brightgreen)
@@ -287,7 +287,7 @@ Tested on Python 3.12; the Docker image uses 3.11.
 | Provider rejects `response_format` | set `api.json_mode: false` |
 
 ## Project structure
-* 🛡️ **Gray Swan Arena:** [zhora_ai (Top 1000 AI Red Teamer)](https://grayswan.ai)
+
 
 ```text
 ComplianceGuard/
