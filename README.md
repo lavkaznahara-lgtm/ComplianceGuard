@@ -1,5 +1,5 @@
 # 🛡️ ComplianceGuard: Auditing the Auditor
-* 🛡️ **Gray Swan Arena:** [zhora_ai (Top 1000 AI Red Teamer)](https://grayswan.ai)
+
 
 
 ![Tests](https://img.shields.io/badge/tests-77%20passing-green) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![Type Checking](https://img.shields.io/badge/mypy--strict-clean-brightgreen)
@@ -319,7 +319,8 @@ ComplianceGuard/
 
 I'm open to questions, suggestions, or job opportunities in AI Safety and LLM Evaluation:
 
-- 🐦 **X (Twitter):** Zhora Pokryshkin
-- ✈️ **Telegram:** @RR_WEB
-- 📧 **Email:** [lavkaznahara@gmail.com]
-* 
+🛡️ **Gray Swan Arena:** [zhora_ai (Top 1000 AI Red Teamer)](https://app.grayswan.ai/profile?edit=true)
+🐦 X (Twitter): https://x.com/zhora_ai
+✈️ Telegram: @RR_WEB
+📧 Email: [lavkaznahara@gmail.com]
+
