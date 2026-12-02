@@ -1,6 +1,6 @@
 # Lower bounds only (no exact pins). See README "Dependency versions" for what
 # was tested at the minimum and at the newest releases.
-streamlit>=1.37.0
+streamlit>=1.67.0
 pydantic>=2.14.4
 pydantic-settings>=2.16.3
 PyYAML>=6.0.4
@@ -11,4 +11,4 @@ thefuzz>=0.22.1
 plotly>=7.1.0
 pandas>=3.1.1
 tqdm>=4.70.1
-pytest>=8.0.0
+pytest>=9.2.0
