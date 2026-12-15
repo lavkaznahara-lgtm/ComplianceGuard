@@ -318,8 +318,7 @@ ComplianceGuard/
 ## 📫 Contact & Connect
 
 I'm open to questions, suggestions, or job opportunities in AI Safety and LLM Evaluation:
-
-🛡️ **Gray Swan Arena:** [zhora_ai (Top 1000 AI Red Teamer)](https://app.grayswan.ai/profile?edit=true)
+[![Gray Swan Winner's Circle](https://img.shields.io/badge/Gray%20Swan-Winner's%20Circle-yellow)](https://app.grayswan.ai/arena/user/6b0635c83be91f189ba376e9)
 🐦 X (Twitter): https://x.com/zhora_ai
 ✈️ Telegram: @RR_WEB
 📧 Email: [lavkaznahara@gmail.com]
